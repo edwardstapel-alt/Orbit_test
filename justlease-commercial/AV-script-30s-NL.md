@@ -1,4 +1,15 @@
 # JustLease — 30” online commercial (NL)
+
+## Render (animatic‑MP4 op deze machine)
+
+```bash
+chmod +x scripts/render-animatic.sh
+./scripts/render-animatic.sh
+```
+
+Levert `output/justlease-30s-animatic.mp4` (1920×1080, 30 s): typografie en vlakken zoals de briefing; echte autofootage moet je nog in monteren — zie het hero‑vlak in scène 3.
+
+---
 **Formaat:** 16:9 landscape · **Duur:** 30 seconden · **Doel:** private lease voelt overzichtelijk, transparant en zonder onverwachte kosten (geen specifieke maandprijs noemen).
 
 **Visuele stijl:** Moderne automotive spot met clean motion design; veel witruimte; grote leesbare NL-typo; helder blauw + warm oranje; grote oranje vlakken zoals referentie; geen luxe sportauto-aesthetic, geen rommelige BG’s, geen snelle cuts.
