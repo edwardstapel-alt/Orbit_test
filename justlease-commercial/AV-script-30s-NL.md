@@ -2,10 +2,36 @@
 
 ## Render (animatic‑MP4 op deze machine)
 
+### Linux / macOS / Git Bash
+
 ```bash
+cd justlease-commercial
 chmod +x scripts/render-animatic.sh
 ./scripts/render-animatic.sh
 ```
+
+### Windows (PowerShell)
+
+1. Ga naar de map **`justlease-commercial`** binnen de repo waar die map staat (niet automatisch in een andere projectmap zoals `Bambelo Marketeer`, tenzij je de map daar hebt gekloond/gekopieerd).
+2. Installeer **FFmpeg** en zorg dat `ffmpeg` in je PATH staat (bijv. `winget install ffmpeg` of [gyan.dev builds](https://www.gyan.dev/ffmpeg/builds/)).
+3. Voer uit:
+
+```powershell
+Set-Location "C:\volledig\pad\naar\justlease-commercial"
+.\scripts\render-animatic.ps1
+```
+
+Optioneel eigen fonts (Noto Sans):
+
+```powershell
+$env:FONT_BOLD = "C:\pad\NotoSans-Bold.ttf"
+$env:FONT_REG  = "C:\pad\NotoSans-Regular.ttf"
+.\scripts\render-animatic.ps1
+```
+
+Zonder `FONT_*` gebruikt het script **Segoe UI** uit `C:\Windows\Fonts`.
+
+**Let op:** in PowerShell bestaan **`chmod`** en **`./script.sh`** niet; gebruik **`render-animatic.ps1`**, of draai het `.sh`-script in **WSL** of **Git Bash**.
 
 Levert `output/justlease-30s-animatic.mp4` (1920×1080, 30 s): typografie en vlakken zoals de briefing; echte autofootage moet je nog in monteren — zie het hero‑vlak in scène 3.
 
